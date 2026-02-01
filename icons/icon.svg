@@ -1,0 +1,5 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" fill="#003262"/>
+  <text x="64" y="64" font-family="Arial" font-size="48" font-weight="bold" fill="#FDB515" text-anchor="middle" dominant-baseline="middle">RMP</text>
+  <text x="64" y="95" font-family="Arial" font-size="16" fill="#FDB515" text-anchor="middle" dominant-baseline="middle">Berkeley</text>
+</svg>

@@ -1,0 +1,160 @@
+/* Styles for RMP rating badges */
+
+.rmp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  padding: 2px 8px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 1px solid #dee2e6;
+  cursor: pointer;
+}
+
+.rmp-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-color: #0066cc;
+}
+
+.rmp-rating {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+/* Color coding for ratings */
+.rmp-rating.rmp-good {
+  color: #28a745;
+  background: #d4edda;
+}
+
+.rmp-rating.rmp-average {
+  color: #ffc107;
+  background: #fff3cd;
+}
+
+.rmp-rating.rmp-poor {
+  color: #dc3545;
+  background: #f8d7da;
+}
+
+.rmp-rating.rmp-neutral {
+  color: #6c757d;
+  background: #e9ecef;
+}
+
+.rmp-count {
+  color: #6c757d;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* No data badge */
+.rmp-badge.rmp-no-data {
+  color: #6c757d;
+  background: #e9ecef;
+  cursor: default;
+  border-color: #ced4da;
+}
+
+.rmp-badge.rmp-no-data:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Loading indicator */
+.rmp-loading {
+  margin-left: 8px;
+  font-size: 14px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Ensure the badge doesn't break layout */
+.rmp-badge * {
+  pointer-events: none;
+}
+
+/* ============= BerkeleyTime Grade Badges ============= */
+
+.bt-grade-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  padding: 2px 8px;
+  background: #f0f4ff;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 1px solid #c5d4f7;
+  cursor: pointer;
+}
+
+.bt-grade-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 102, 204, 0.2);
+  border-color: #3366cc;
+}
+
+.bt-grade-value {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+.bt-grade-letter {
+  color: #555;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Color coding for grades */
+.bt-grade-value.bt-grade-good {
+  color: #1a7f37;
+  background: #d3f5dd;
+}
+
+.bt-grade-value.bt-grade-average {
+  color: #9a6700;
+  background: #fff8c5;
+}
+
+.bt-grade-value.bt-grade-below {
+  color: #bc4c00;
+  background: #ffebe9;
+}
+
+.bt-grade-value.bt-grade-poor {
+  color: #cf222e;
+  background: #ffcecb;
+}
+
+.bt-grade-value.bt-grade-neutral {
+  color: #57606a;
+  background: #eaeef2;
+}
+
+/* Ensure the badge doesn't break layout */
+.bt-grade-badge * {
+  pointer-events: none;
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Berkeley RMP Rating Display",
+  "version": "1.0.1",
+  "description": "Displays Rate My Professor ratings and BerkeleyTime average grades next to professors and courses",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
