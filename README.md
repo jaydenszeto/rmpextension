@@ -2,6 +2,8 @@
 
 A Chrome extension that displays Rate My Professor ratings next to professor names on UC Berkeley's CalCentral class search pages.
 
+<img width="1194" height="809" alt="image" src="https://github.com/user-attachments/assets/b3baf2b8-8676-4f1b-a34c-7a62f057483e" />
+
 ## Features
 
 - 🎯 **Automatic Detection**: Finds professor names on class search pages
